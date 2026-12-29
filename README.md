@@ -5,7 +5,7 @@
 Template repository for writing a [Horae](https://github.com/horae-dev/horae) plugin: a
 `plugin.yaml` manifest, an MCP stdio server built on
 [`horae-sdk`](https://github.com/horae-dev/horae/tree/main/sdk), recorded-input tests, CI,
-`graft.yaml` and `AGENTS.md`. A repository made from it passes CI unchanged.
+`AGENTS.md`. A repository made from it passes CI unchanged.
 
 ## What is in it
 
@@ -22,7 +22,7 @@ Template repository for writing a [Horae](https://github.com/horae-dev/horae) pl
 | `scripts/rename.py` | Renames the example to your plugin in one step (see below). |
 | `.github/workflows/ci.yml` | Lockfile, ruff, mypy (strict), pytest with an 85% coverage gate, gitleaks, and the aggregate **CI OK** check. In this repository only, **Template copy** also renames a copy of the template with `scripts/rename.py` and runs those checks on it. |
 | `docs/authoring-checklist.md` | The [plugin authoring checklist](docs/authoring-checklist.md): permissions, secrets, untrusted input, recorded fixtures, degraded handling, docs and release. Go through it before each pull request and release. |
-| `graft.yaml`, `AGENTS.md` | Review policy and the working rules for agents and humans. |
+| `AGENTS.md` | The working rules for agents and humans. |
 
 `horae-sdk` 0.9 (`>=0.9,<0.10`) comes from PyPI, pinned with hashes by `uv.lock`, so every
 build uses the same SDK until the lock changes. Renovate waits 7 days before proposing a new
